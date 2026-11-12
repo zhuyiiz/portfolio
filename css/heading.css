@@ -1,5 +1,5 @@
 :root {
-    --heading-bg-col: color-mix(in srgb, var(--color-text-link) 50%, transparent);
+    --heading-bg-col: var(--color-bg-3);
 }
 
 #img-box {
@@ -9,7 +9,7 @@
     padding: 15dvh 20vw;
 
     background: linear-gradient(var(--heading-bg-col), transparent);
-    border-radius: 0px 100% / 10% ;
+    /* border-radius: 0px 100% / 10% ; */
 
     display: flex;
     flex-direction: column;

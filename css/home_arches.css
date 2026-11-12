@@ -2,7 +2,7 @@
     --overlap-area-h: 125vw;
     --arch-w: 15vw;
     --arch-h: 80vw;
-    --arch-bg-col: color-mix(in srgb, var(--color-text-link) 50%, transparent);
+    --arch-bg-col: var(--color-bg-3);
 }
 
 #projects-box {

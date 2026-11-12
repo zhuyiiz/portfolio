@@ -6,7 +6,7 @@
     --tab-w: 8vw;
     --tab-h: 4vw;
     --tab-pos-x: calc(var(--book-w) * 0.5 - 2vw);
-    --shadow-col: color-mix(in srgb, var(--color-bg-2) 50%, transparent);
+    --shadow-col: color-mix(in srgb, var(--color-bg) 50%, transparent);
     --book-corner: 2px;
 }
 
@@ -154,13 +154,13 @@
     cursor: pointer;
 }
 .tab-front {
-    border-color: var(--color-text-link);
-    background-color: var(--color-text-link);
+    border-color: color-mix(in srgb, var(--color-text-2) 50%, var(--color-text-link));
+    background-color: color-mix(in srgb, var(--color-text-2) 50%, var(--color-text-link));
 }
 .tab-back {
     backface-visibility: hidden;
-    border-color: color-mix(in srgb, var(--color-text-link) 25%, var(--color-bg));
-    background-color: color-mix(in srgb, var(--color-text-link) 25%, var(--color-bg));
+    border-color: var(--color-text-link);
+    background-color: var(--color-text-link);
     transform: rotateY(180deg);
     backface-visibility: visible;
 }

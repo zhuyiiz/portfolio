@@ -1,7 +1,7 @@
 :root {
     --arch-w: 15vw;
     --arch-h: 50vw;
-    --arch-bg-col: color-mix(in srgb, var(--color-text-link) 50%, transparent);
+    --arch-bg-col: var(--color-bg-3);
     --div-spacing: 5vh;
 }
 #about-cover-box {
@@ -50,7 +50,7 @@
 #desc-box {
     display: flex;
     flex-direction: column;
-    gap: var(--div-spacing);
+    gap: 2vh;
 }
 #desc-box p {
     text-wrap: wrap;

@@ -8,6 +8,7 @@
 
     --color-bg: #050623; /*141759*/
     --color-bg-2: #040513;
+    --color-bg-3:  color-mix(in srgb, var(--color-text-link) 30%, var(--color-bg));
     --color-text: white;
     --color-text-2: #B0C9EB;
     --color-text-link: #728191;
@@ -18,7 +19,7 @@
 
 *{
     margin: 0;
-    line-height: 95%;
+    /* line-height: 95%; */
     box-sizing: border-box;
 }
 html{
@@ -51,17 +52,17 @@ h3 {
     font-weight: 500;
     font-style: normal;
     font-size: var(--h3-size);
-    color: var(--color-text-2);
+    color: var(--color-text);
 }
 h4 {
     font-family: "Montserrat", sans-serif;
-    font-weight: 400;
+    font-weight: 00;
     font-style: normal;
     font-size: var(--h4-size);
     color: var(--color-text-2);
     
     margin: -1px;
-    border: 1px solid var(--color-text-2);
+    background-color: var(--color-bg-3);
     padding: 5px 10px;
     border-radius: 15px;
     width: fit-content;
@@ -70,7 +71,7 @@ h4 {
 
 p {
     font-family: "Montserrat", sans-serif;
-    font-weight: 200;
+    /* font-weight: 200; */
     font-style: normal;
     font-size: var(--p-size);
     color: var(--color-text-2);
@@ -80,7 +81,7 @@ a {
     text-decoration: none;
     
     font-family: "Montserrat", sans-serif;
-    font-weight: 0;
+    font-weight: 500;
     font-style: normal;
     font-size: var(--a-size);
     color: var(--color-text-link-2);

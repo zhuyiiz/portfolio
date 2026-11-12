@@ -7,17 +7,17 @@
     align-items: center;
 
     /* background-color: color-mix(in srgb, var(--color-text-link) 50%, transparent); */
-    -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
-    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
 }
 #cover-box::before {
   content: "";
   position: absolute;
   inset: 0;
   
-  background-image: url(../img/illust/1IcyGlass.png);
+  background-image: url(../img/illust/1IcyGlassCropped.png);
   background-size: cover;
-  background-position: right;
+  background-position: left;
   
   opacity: 0.5;
   z-index: -1;
@@ -28,11 +28,14 @@
     position: relative;
     width: fit-content;
 }
+#title-box h1 {
+    line-height: 95%;
+}
 
 #hi {
     margin-left: -18%;
     /* font-family: "Chonburi", serif; */
-    font-weight: 700;
+    font-weight: 500;
 }
 
 #joey {
@@ -50,19 +53,35 @@
     margin-left: 100%;
 }
 
+#roles {
+    margin: auto;
+    margin-top: 10%;
+    margin-bottom: 20%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.role {
+    text-align: center;
+    font-weight: 500;
+}
+
 #slogan {
     margin: auto;
-    margin-top: 20%;
-    margin-bottom: 20%;
+    margin-top: -15vh;
+    margin-bottom: 3vh;
     text-align: center;
+    /* font-weight: 700; */
 }
 
 #title-arrow {
     margin: auto;
+    margin-bottom: 3vh;
+
     width: 15px;
     height: 15px;
-    border-left: 1px solid var(--color-text-2);
-    border-bottom: 1px solid var(--color-text-2);
+    border-left: 1.5px solid var(--color-text-2);
+    border-bottom: 1.5px solid var(--color-text-2);
     rotate: -45deg;
     animation: hoveringArrow 1s ease-in infinite alternate;
 }
@@ -113,6 +132,14 @@
         margin-bottom: 5px;
     }
     
+    #roles {
+        flex-direction: column;
+        gap: 3px;
+    }
+    .dot {
+        display: none;
+    }
+
     #slogan {
         width: 40vw;
         text-wrap: balance;
