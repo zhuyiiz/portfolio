@@ -1,6 +1,6 @@
 #footer {
-    /* background-color: var(--color-bg-3); */
-    background-color: color-mix(in srgb, var(--color-bg-3) 50%, transparent);
+    background-color: var(--color-bg-3);
+    /* background-color: color-mix(in srgb, var(--color-bg-3) 50%, transparent); */
 
     padding: 30px;
     width: 100vw;
@@ -24,8 +24,8 @@
     object-fit: contain;
     color: white;
     filter: brightness(0) invert(44%) sepia(65%)  hue-rotate(180deg);
-    /* filter: brightness(0) invert(16%) sepia(50%)  hue-rotate(185deg); */
+    /* filter: brightness(0) invert(16%) sepia(95%)  hue-rotate(185deg); */
 }
 .social-icon img:hover {
-    filter: brightness(0) invert(60%) sepia(90%)  hue-rotate(180deg);
+    filter: brightness(0) invert(66%) sepia(80%)  hue-rotate(180deg);
 }
