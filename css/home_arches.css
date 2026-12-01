@@ -7,7 +7,7 @@
 
 #projects-box {
     display: block;
-    padding-top: 25vh;
+    padding-top: 45vh;
 }
 
 #arch-letter-overlap {
@@ -42,7 +42,7 @@
 
 @media (aspect-ratio < 1/1) {
     :root {
-        --overlap-area-h: 225vw;
+        --overlap-area-h: 325vw;
         --arch-w: 30vw;
         --arch-h: 160vw;
     }

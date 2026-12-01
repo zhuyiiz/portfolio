@@ -1,6 +1,6 @@
 :root {
-    --submenu-bg-col: color-mix(in srgb, var(--color-bg) 75%, transparent);
-    --submenu-bg-col-mobile: color-mix(in srgb, var(--color-bg-3) 50%, transparent);
+    --submenu-bg-col: color-mix(in srgb, var(--color-bg) 75%, transparent); /* darker */
+    --submenu-bg-col-mobile: color-mix(in srgb, var(--color-bg-3) 50%, transparent); /* lighter */
 }
 
 #nav-entire {
@@ -38,7 +38,9 @@
     margin-top: -15px;
     margin-right: -30px;
     padding: 10px 25px;
-    background: var(--submenu-bg-col);
+    background-color: var(--submenu-bg-col-mobile);
+    transition: background-color 0.5s ease-in-out;
+
     border-radius: 5px;
     list-style-type: none;
 }
@@ -119,7 +121,7 @@
         padding-right: 40px;
 
         text-align: left;
-        background-color: var(--color-bg-2);    
+        background-color: var(--color-bg-2);  
     }
 
     .menu-icon {
@@ -129,7 +131,7 @@
         margin-right: -20px;
     }
 
-   .menu-bar {
+    .menu-bar {
         display: block;
         width: 22.5px;
         height: 3px;
@@ -143,7 +145,7 @@
         gap: 20px;
         padding: 0px 0px 0px 40px;
         margin-top: 0px;
-        background: transparent;
+        background-color: var(--color-bg-2);  
     }
 
     .submenu-ul {

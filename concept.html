@@ -20,7 +20,7 @@
 	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
 
 </head> 
-<body> 
+<body onload="alternatingProjects();"> 
 	<div id="nav-entire">
 		<div id="logo-box">
 			<audio id="sound-star" src="sparkle.wav" autostart="false"></audio>
@@ -89,8 +89,8 @@
     <div id="projects-box">
 		<div id="project4" class="proj-box">
 			<div class="proj-txt">
-				<a href="concept_2026beyondnova.html"><div class="proj-head"><h2>Beyond Nova</h2></div></a>
-				<h3>2026</h3>
+				<div class="proj-head"><a href="concept_2026beyondnova.html"><h2>Beyond Nova</h2></a></div>
+				<h3 class="proj-year">2026</h3>
 				<div class="proj-info">
 					<div class="proj-tools">
 						<h3>tools</h3>
@@ -108,6 +108,7 @@
 					</div>
 				</div>
 				<div class="proj-desc"><p><script>insertConceptDesc("BeyondNova2026");</script></p></div>
+				<div class="button btn-comp"><a href="concept_2026beyondnova.html"><h3>view project</h3></a></div>
 			</div>
 
 			<div class="proj-imgs">
@@ -115,12 +116,13 @@
 					<img class="proj-img" src="img/beyond_nova_trailer/ts_s1.png" alt="project3-image1">
 				</div></a>
 			</div>
+			<div class="button btn-mobile"><a href="concept_2026beyondnova.html"><h3>view project</h3></a></div>
 		</div>
 
 		<div id="project3" class="proj-box">
 			<div class="proj-txt">
-				<a href="concept_2025janitorsmystery.html"><div class="proj-head"><h2>Janitor's Mystery</h2></div></a>
-				<h3>2025</h3>
+				<div class="proj-head"><a href="concept_2025janitorsmystery.html"><h2>Janitor's Mystery</h2></a></div>
+				<h3 class="proj-year">2025</h3>
 				<div class="proj-info">
 					<div class="proj-tools">
 						<h3>tools</h3>
@@ -138,6 +140,7 @@
 					</div>
 				</div>
 				<div class="proj-desc"><p><script>insertConceptDesc("JanitorsMystery2025");</script></p></div>
+				<div class="button btn-comp"><a href="concept_2025janitorsmystery.html"><h3>view project</h3></a></div>
 			</div>
 
 			<div class="proj-imgs">
@@ -148,12 +151,13 @@
 					<img class="proj-img" src="img/janitor's mystery/jm_classroom2.png" alt="project3-image2">
 				</div></a>
 			</div>
+			<div class="button btn-mobile"><a href="concept_2025janitorsmystery.html"><h3>view project</h3></a></div>
 		</div>
 
 		<div id="project2" class="proj-box">
 			<div class="proj-txt">
-				<a href="concept_2025hungrylegs.html"><div class="proj-head"><h2>Hungry Legs</h2></div></a>
-				<h3>2025</h3>
+				<div class="proj-head"><a href="concept_2025hungrylegs.html"><h2>Hungry Legs</h2></a></div>
+				<h3 class="proj-year">2025</h3>
 				<div class="proj-info">
 					<div class="proj-tools">
 						<h3>tools</h3>
@@ -171,6 +175,7 @@
 					</div>
 				</div>
 				<div class="proj-desc"><p><script>insertConceptDesc("HungryLegs2025");</script></p></div>
+				<div class="button btn-comp"><a href="concept_2025hungrylegs.html"><h3>view project</h3></a></div>
 			</div>
 
 			<div class="proj-imgs">
@@ -178,12 +183,13 @@
 					<img class="proj-img" src="img/hungrylegsplaceholder.png" alt="project3-image1">
 				</div></a>
 			</div>
+			<div class="button btn-mobile"><a href="concept_2025hungrylegs.html"><h3>view project</h3></a></div>
 		</div>
 
 		<div id="project1" class="proj-box">
 			<div class="proj-txt">
-				<a href="concept_2024constantoutput.html"><div class="proj-head"><h2>Constant Output</h2></div></a>
-				<h3>2024</h3>
+				<div class="proj-head"><a href="concept_2024constantoutput.html"><h2>Constant Output</h2></a></div>
+				<h3 class="proj-year">2024</h3>
 				<div class="proj-info">
 					<div class="proj-tools">
 						<h3>tools</h3>
@@ -199,6 +205,7 @@
 					</div>
 				</div>
 				<div class="proj-desc"><p><script>insertConceptDesc("ConstantOutput2024");</script></p></div>
+				<div class="button btn-comp"><a href="concept_2024constantoutput.html"><h3>view project</h3></a></div>
 			</div>
 
 			<div class="proj-imgs">
@@ -211,13 +218,15 @@
 					</div></a>
 				</div>
 			</div>
+			<div class="button btn-mobile"><a href="concept_2024constantoutput.html"><h3>view project</h3></a></div>
 		</div>
     </div>
 
     <div id="footer">
         <div id="social-icons">
-            <div class="social-icon"><a href="https://www.instagram.com/zhuyiiz/" ><img src="img/instagram.png" alt="instagram-icon" id="insta"></a></div>
-            <div class="social-icon"><a href="mailto:joeyzhuyiiz@gmail.com" ><img src="img/mail-inbox-app.png" alt="mail-icon" id="mail"></a></div>
+            <div class="social-icon"><a href="mailto:joeyzhuyiiz@gmail.com" ><img src="img/icons/icon-envelope-filled.svg" alt="mail-icon" id="mail"></a></div>
+			<div class="social-icon"><a href="https://www.instagram.com/zhuyiiz/" ><img src="img/icons/icon-instagram-filled.svg" alt="instagram-icon" id="insta"></a></div>
+			<div class="social-icon"><a href="https://www.linkedin.com/in/joey-cheung-is-me/" ><img src="img/icons/icon-linkedin-filled.svg" alt="linkedin-icon" id="linkedin"></a></div>
         </div>
     </div>
 </body> 

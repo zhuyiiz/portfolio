@@ -197,7 +197,9 @@
         margin-bottom: 50vw;
     }
     
-
+    #book h2 { /*temporary*/
+        font-size: 5vw;
+    }
 
     .book-page {
         flex-direction: column;

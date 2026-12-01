@@ -8,6 +8,8 @@
     --project-h: calc(var(--letter-h) * (23 / 25));
     --shadow-col: color-mix(in srgb, var(--color-bg-2) 50%, transparent);
     --letter-corner: 1px;
+    --ribbon-thickness: calc(var(--letter-h) * 0.25);
+    --ribbon-length: calc(var(--letter-w) * 0.85);
 }
 
 #letters-box {
@@ -29,13 +31,20 @@
     
     width: var(--letter-w);
     height: var(--letter-h);
+    
+    scale: 1;
+    transition: scale ease-out;
+    transition-duration: 0.15s;
 }
-
+.letter:hover {
+    scale: 1.05;
+}
 
 
 .letter-back {
     position: absolute;
     top: 0;
+    z-index: -1;
 
     width: 100%;
     height: 100%;
@@ -49,13 +58,21 @@
 .letter-project {
     display: block;
     position: absolute;
+    z-index: 0;
+    rotate: 0deg;
     bottom: 0vw;
-    transition: bottom ease-out;
+    margin: 0;
+    transition: bottom ease-out, 
+                z-index, 
+                rotate ease-out, margin-left ease-out, 
+                margin-bottom ease-in-out;
 
-    max-width: var(--project-w);
+    width: var(--project-w);
     max-height: var(--project-h);
     overflow: hidden;
 
+    border: solid color-mix(in srgb, var(--color-text-2) 25%, var(--color-text));
+    border-width: 10px;
     border-radius: var(--letter-corner);
     box-shadow: 0px 0px 5px 0px var(--shadow-col);
 }
@@ -71,27 +88,72 @@
     bottom: 0;
 
     width: 100%;
-    height: 75%;
+    height: 65%;
 
     /* border: 1px solid var(--color-text-link); */
     background-color: color-mix(in srgb, var(--color-text-2) 50%, var(--color-text));
     border-radius: var(--letter-corner);
-    /* box-shadow: 0px -1px 5px 0px var(--shadow-col); */
+    box-shadow: 0px -5px 5px -5px var(--shadow-col);
 }
 .letter-cover {
     position: absolute;
     top: 0;
     z-index: 1;
     transform-origin: top center;
-    transition: transform z-index box-shadow ease-out;
+    transition: transform ease-in-out, 
+                box-shadow ease-in-out,
+                z-index;
 
     width: 100%;
-    height: 50%;
+    height: 65%;
 
     /* border: 1px solid white; */
-    background-color: color-mix(in srgb, var(--color-text-2) 25%, var(--color-text));;
+    background-color: color-mix(in srgb, var(--color-text-2) 25%, var(--color-text));
     border-radius: var(--letter-corner) var(--letter-corner) 50% 50%;
     box-shadow: 0px 1px 5px 0px var(--shadow-col);
+}
+
+.r-comp {display:flex;}
+.r-mobile {display:none;}
+.ribbon {
+    position: absolute;
+    align-items: center;
+    top: 0;
+    transition: left ease-in-out,
+                top ease-in-out;
+
+    width: var(--ribbon-length);
+    height: var(--ribbon-thickness);
+    background: var(--color-text-2);
+}
+.ribbon:before, .ribbon:after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    z-index: -1; 
+}
+.ribbon:after {top: 0; border-bottom: 0; border-top: var(--ribbon-thickness) solid var(--color-text-2);}
+.ribbon:before {bottom: 0; border-top: 0; border-bottom: var(--ribbon-thickness) solid var(--color-text-2);}
+.r1:after, .r3:after,
+.r1:before, .r3:before {left: calc(var(--ribbon-length) - var(--letter-w) - 1%); border-right: 0; border-left: var(--ribbon-thickness) solid transparent;}
+.r2:after, .r2:before {left: calc(var(--ribbon-length) - 1%); border-left: 0; border-right: var(--ribbon-thickness) solid transparent;}
+
+.r1, .r3 {left: 0%; justify-content: right;}
+.r2 {left: 25%; justify-content: left;}
+
+.r1 h2, .r3 h2 {padding-left: 5%; padding-right: 45%; text-align: right;}
+.r2 h2 {padding-right: 5%; padding-left: 35%; text-align: left;}
+
+.letter.in-view .ribbon {
+    transition-duration: 0.4s; 
+    transition-delay: 0.9s;
+}
+.letter.in-view .r1, .letter.in-view .r3 {left: -75%;}
+.letter.in-view .r2 {left: 100%;}
+.letter.out-view .ribbon {
+    transition-duration: 0.2s;
+    transition-delay: 0s;
 }
 
 
@@ -108,68 +170,111 @@
     }
 }
 
-@keyframes opencloseLetter {
-  from {
-    z-index: 1;
-    transform: scaleY(1);
-    box-shadow: 0px 1px 10px 0px var(--shadow-col);
-  }
-  to {
-    z-index: 0;
-    transform: scaleY(-1);
-    box-shadow: 0px 1px 10px -10px var(--shadow-col)
-  }
-}
-@keyframes opencloseProject  {
-  from {bottom: 0%;}
-  to {bottom: 85%;}
-}
-
+.l2 {margin-bottom: 1%;}
+.l3 {margin-bottom: 8%;}
 #letter1 {
     rotate: 3deg;
     animation: hoveringLetters 3s ease-in-out infinite;
-    margin-left: 100px;
+    margin-left: 25%;
 }
 #letter2 {
     rotate: -3deg;
     animation: hoveringLetters 2.5s ease-in-out infinite;
-    margin-right: 100px;
+    margin-right: 25%;
 }
 #letter3 {
     rotate: 3deg;
     animation: hoveringLetters 3s ease-in-out infinite;
-    margin-left: 100px;
+    margin-left: 25%;
 }
 
 .letter.in-view .letter-cover {
     z-index: 0;
     transform: scaleY(-1);
-    box-shadow: 0px 1px 10px -10px var(--shadow-col);
-    transition-duration: 0.20s;
-    transition-delay: 0.1s;
+    box-shadow: 0px 5px 5px -5px var(--shadow-col);
+    transition-duration: 0.3s, 0.3s, 0s;
+    transition-delay: 0.4s, 0.4s, 0.6s;
 }
 .letter.in-view .letter-project {
-    bottom: 80%;
-    transition-duration: 0.40s;
-    transition-delay: 0.2s;
+    z-index: 1;
+    margin-bottom: -35%;
+    transition-duration: 0.4s, 0s, 0.4s, 0.4s, 0.5s; /*bot, z, rot, m-left, m-bot*/
+    transition-delay: 0.6s, 0.85s, 0.85s, 0.85s, 0.9s; /* move up,  switch z + rotate + expand,  move down */
+}
+.letter.in-view .lp1 {
+    rotate: 0deg;
+    bottom: calc(75% * 1.25);
+    margin-left: -50%;
+    animation: hoveringLetters 2.5s ease-in-out infinite;
+}
+.letter.in-view .lp2 {
+    rotate: -3deg;
+    bottom: calc(75% * 2);
+    animation: hoveringLetters 3s ease-in-out infinite;
+}
+.letter.in-view .lp3 {
+    rotate: 3deg;
+    bottom: 75%;
+    margin-left: 50%;
+    animation: hoveringLetters 3.5s ease-in-out infinite;
 }
 
 .letter.out-view .letter-cover {
-    transition-duration: 0.35ss;
-    transition-delay: 0.15s;
+    transition-duration: 0.6s;
+    transition-delay: 0.4s;
 }
 .letter.out-view .letter-project {
-    transition-duration: 0.25s;
-    transition-delay: 0s;
+    transition-duration: 0.4s, 0s, 0.2s, 0.2s, 0.2s;  /* bot, z, rot, m-left, m-bot*/
+    transition-delay: 0.1s, 0.15s, 0s, 0s, 0s; /* unrotate + unexpand + move up,  switch z,  move down */
 }
 
 
+
+#i1 img{
+    margin-left: calc(var(--project-w) * -0.25);
+    margin-top: calc(var(--project-w) * -0.5);
+}
 
 @media (aspect-ratio < 1/1) {
     :root {
-        --area-h: 225vw;
+        --area-h: 325vw;
         --letter-pos: -10vw;
-        --letter-w: 45vw;
-        --letter-h: 30vw;
+        --letter-w: 60vw;
+        --letter-h: 40vw;
+        --ribbon-thickness: calc(var(--letter-w) * 0.5);
+        --ribbon-length: calc(var(--letter-h) * 0.45);
     }
+
+    .letter-project {border-width: 5px;}
+    #letter1 {margin-left: 0%;}
+    #letter2 {margin-right: 0%;}
+    #letter3 {margin-left: 0%;}
+
+    .r-comp {display:none;}
+    .r-mobile {display:flex;}
+    .ribbon {
+        top: 0%;
+        left: auto;
+        justify-content: center;
+        width: var(--ribbon-thickness);
+        height: var(--ribbon-length);
+    }
+    .ribbon:before, .ribbon:after {
+        position: absolute;
+        content: "";
+        width: 0;
+        height: 0;
+
+        top: 99%;
+        bottom: 0;
+        left: 0;
+        border-bottom: 0; 
+        border-top: var(--ribbon-length) solid var(--color-text-2);
+    }
+    .ribbon:after {border-left:0; border-right: var(--ribbon-thickness) solid transparent;}
+    .ribbon:before {border-right:0; border-left: var(--ribbon-thickness ) solid transparent;}
+
+    .ribbon h2 {padding: 15% 10% 0 10%; text-align: center; font-size: 4.3vw;}
+
+    .letter.in-view .ribbon {left: auto; top: 100%; transition-delay: 0.6s;}
 }

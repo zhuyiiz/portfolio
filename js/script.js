@@ -1,22 +1,47 @@
-function starAudio() {
-    let starSound = document.getElementById('sound-star');
-    starSound.play();
-}
-
-window.onresize = function() {
+window.onresize = function() { //note: only one window.onresize, alt is window.addEventListener('resize'
     const dropdown = document.getElementById("menu-dropdown");
+    const navbar = document.querySelector(".menu-ul");
     const submenu = document.querySelectorAll(".submenu-ul");
-    let divWidth = window.innerWidth;
+    // let divWidth = window.innerWidth;
+    let mq = window.matchMedia("(max-width: 700px)");
 
-    if (divWidth<=700) {
+    if (mq.matches) { //mobile
         dropdown.style.display = "none";
+        navbar.style.backgroundColor = "var(--color-bg-2)";
         bar1.style.rotate = "0deg";
         bar2.style.opacity = "100";
         bar3.style.rotate = "0deg";
         submenu.forEach(submenu => {submenu.style.display = "none";});
-    }else{
+    }else{ //desktop
         dropdown.style.display = "block";
+        let scrollY = this.scrollY;
+        if (scrollY > 100) {
+            navbar.style.backgroundColor = "var(--submenu-bg-col)"; //darker
+        }else{
+            navbar.style.backgroundColor = "var(--submenu-bg-col-mobile)"; //lighter
+        }
     }
+}
+
+window.addEventListener("scroll", () => {
+    let scrollY = this.scrollY;
+    const navbar = document.querySelector(".menu-ul");
+    let mq = window.matchMedia("(max-width: 700px)");
+
+    if (mq.matches) { //mobile
+        navbar.style.backgroundColor = "var(--color-bg-2)";
+    }else{ //desktop
+        if (scrollY > 100) {
+            navbar.style.backgroundColor = "var(--submenu-bg-col)"; //darker
+        }else{
+            navbar.style.backgroundColor = "var(--submenu-bg-col-mobile)"; //lighter
+        }
+    }
+})
+
+function starAudio() {
+    let starSound = document.getElementById('sound-star');
+    starSound.play();
 }
 
 function clickMenuDropdown() {
@@ -75,5 +100,17 @@ function leaveSubMenuDropdown(menulink) {
         submenu.style.display = "none";
         arrow.style.rotate = "-45deg";
         arrow.style.marginTop = "-5px";
+    }
+}
+
+function alternatingProjects() {    
+    const maxProjNum = 5;
+    for (let projNum = 1; projNum < maxProjNum; projNum++) {
+        if (projNum % 2 == 0) {
+            const projBoxId = "project" + projNum;
+            const projBox = document.getElementById(projBoxId);
+            
+            projBox.classList.add("proj-alternate");
+        }
     }
 }

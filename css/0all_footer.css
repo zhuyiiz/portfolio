@@ -1,6 +1,6 @@
 #footer {
-    /* background-color: var(--color-bg-2); */
-    background-color: color-mix(in srgb, var(--color-text-link) 50%, transparent);
+    /* background-color: var(--color-bg-3); */
+    background-color: color-mix(in srgb, var(--color-bg-3) 50%, transparent);
 
     padding: 30px;
     width: 100vw;
@@ -10,21 +10,22 @@
 
 #social-icons {
     display: flex;
-    justify-self: right;
-    gap: 10px;
+    align-items: center;
+    justify-self: center;
+    gap: 30px;
 }
 .social-icon {
-    height: 30px;
+    width: 30px;
 }
 .social-icon img {
     display: block;
-    height: 100%;
+    width: 100%;
+    height: auto;
     object-fit: contain;
     color: white;
-    filter: brightness(0) invert(60%) sepia(90%)  hue-rotate(180deg);
+    filter: brightness(0) invert(44%) sepia(65%)  hue-rotate(180deg);
+    /* filter: brightness(0) invert(16%) sepia(50%)  hue-rotate(185deg); */
 }
-
-#mail {
-    height: 34px;
-    margin-top: -2px;
+.social-icon img:hover {
+    filter: brightness(0) invert(60%) sepia(90%)  hue-rotate(180deg);
 }

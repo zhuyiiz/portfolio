@@ -33,7 +33,7 @@
 }
 
 #hi {
-    margin-left: -18%;
+    margin-left: -15%;
     /* font-family: "Chonburi", serif; */
     font-weight: 500;
 }
@@ -68,15 +68,15 @@
 
 #slogan {
     margin: auto;
-    margin-top: -15vh;
-    margin-bottom: 3vh;
+    margin-top: -10vh;
+    margin-bottom: 1vh;
     text-align: center;
     /* font-weight: 700; */
 }
 
 #title-arrow {
     margin: auto;
-    margin-bottom: 3vh;
+    margin-bottom: 5vh;
 
     width: 15px;
     height: 15px;
@@ -117,7 +117,7 @@
 #star4 {top: 14%;left: 75%;}
 #star5 {top: 18%;left: 72%;}
 #star6 {top: 21%;left: 68%;}
-#star7 {top: 58%;left: 70%;}
+#star7 {top: 63%;left: 70%;}
 
 
 
