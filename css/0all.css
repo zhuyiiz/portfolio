@@ -34,15 +34,16 @@ body{
 }
 
 h1 {
-    font-family: "Chonburi", serif;
-    font-weight: 100;
+    font-family: "basenji-variable", sans-serif;
+    font-weight: 800;
+    letter-spacing: 2px;
     font-style: normal;
     font-size: var(--h1-size);
     color: var(--color-text);
 }
 h2 {
-    font-family: "Chonburi", serif;
-    font-weight: 100;
+    font-family: "basenji-variable", sans-serif;
+    font-weight: 200;
     font-style: normal;
     font-size: var(--h2-size);
     color: var(--color-text);
