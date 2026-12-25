@@ -2,7 +2,7 @@ function insertConceptDesc(descName) {
     if (descName === "BeyondNova2026") {
         var descText = 'An assortment of concept and character designs for my passion project following the lives of magic-welding students who explore a vast fantasical world as they train to advance their abilities.<br>This project is still a work in progress.';
     } else if (descName === "JanitorsMystery2025") {
-        var descText = 'Concept and illustration work for a singleplayer puzzle game where the player, a janitor, aims to clean up an abandoned school but unveils a dark secret in the process. Collaborated with and programed by Johnathan Huang & Hailee Yun.';
+        var descText = 'Concept and illustration work for a singleplayer puzzle game where the player, a janitor, aims to clean up an abandoned school but unveils a dark secret in the process. Collaborated with and programmed by Johnathan Huang & Hailee Yun.';
     } else if (descName === "HungryLegs2025") {
         var descText = 'Concept and illustration work for a two-player top-down game where hungry players must compete to eat the most legs within 3 minutes. Collaborated with and programed by Max Ta. Play with a friend on <a class="p-link" href="https://flooflezmt.itch.io/leg-hungry">https://flooflezmt.itch.io/leg-hungry.</a>';
     } else if (descName === "ConstantOutput2024") {

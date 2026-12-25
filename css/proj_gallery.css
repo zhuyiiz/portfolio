@@ -13,6 +13,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
+    justify-content: center;
     gap: 10px;
     width: 100%;
 }
@@ -41,11 +42,47 @@
     object-fit: contain;
 }
 
+
+
+.img-hover-box {
+    position: relative;
+    display: inline-block; /* Shrinks container to fit the image */
+    
+}
+.img-hover-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.img-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.15s ease-in-out;
+}
+.img-hover-box:hover .img-hover,
+.img-hover-box:focus-within .img-hover { /* Reveal on hover (and keyboard focus if wrapped in a link) */
+    opacity: 1;
+}
+.img-default {
+    opacity: 1;
+}
+.img-hover-box:hover .img-default,
+.img-hover-box:focus-within .img-default { /* Reveal on hover (and keyboard focus if wrapped in a link) */
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+
 #i1{flex-grow: 1.51;}
 #i2{flex-grow: 2.96;}
 #i3{flex-grow: 0.616;}
 #c1{flex: 1.1;}
 #c2{flex: 0.7;}
+#c3{flex: 0.7;}
+#c4{flex: 0.34;}
 
 
 @media only screen and (max-width: 700px) {

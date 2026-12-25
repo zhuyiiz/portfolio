@@ -42,7 +42,7 @@
 
 
 .heading-desc {
-    margin-top: 3vh;
+    margin-top: max(20px, 3vh);
     text-align: center;
     text-wrap: balance;
 }
@@ -50,11 +50,11 @@
 
 
 #heading-info {
-    margin-top: 3vh;
+    margin-top: max(20px, 3vh);
     
     display: flex;
     justify-content: center;
-    gap: 3vh;
+    gap: max(20px, 3vh);
     
     width: 100%;
 }
@@ -68,14 +68,6 @@
 #heading-tools {
     align-items: end;
 }
-/* .heading-tool, .heading-skill {
-    margin: -1px;
-    border: 1px solid var(--color-text-2);
-    padding: 5px 6px;
-    border-radius: 15px;
-    width: fit-content;
-    height: fit-content;
-} */
 
 
 
@@ -84,18 +76,14 @@
         padding-left: 15vw;
         padding-right: 15vw;
     }
+
+    #heading-info {
+        gap: 15px;
+    }
 }
 @media only screen and (max-height: 700px) {
     #img-box {
         padding-top: 105px;
         padding-bottom: 105px;
-    }
-
-    .heading-desc {
-        margin-top: 20px;
-    }
-    #heading-info {
-        margin-top: 20px;
-        gap: 20px;
     }
 }
