@@ -36,15 +36,20 @@
 }
 .proj-tools, .proj-skills {
     display: flex;
+    align-items: center;
     gap: 5px;
 }
-.proj-tools h3, .proj-skills h3 {
+/* .proj-tools h3, .proj-skills h3 {
     margin-top: 4px;
-}
+} */
 .proj-tools div, .proj-skills div {
     display: flex;
     flex-wrap: wrap;
     gap: 5px;
+}
+.proj-tools .tool-icon img {
+    color: white;
+    filter: brightness(0) invert(44%) sepia(65%)  hue-rotate(180deg);
 }
 .proj-desc {
     margin: 2vh 0;

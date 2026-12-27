@@ -7,8 +7,8 @@
 #about-cover-box {
     margin: auto;
     padding: 20vh 0 10vh 0;
-    width: 100dvw;
-    /* height: 100dvh; */
+    width: 100vw;
+    /* height: 100vh; */
 
     display: flex;
     flex-direction: row-reverse;
@@ -91,22 +91,6 @@
     gap: 15px;
 }
 
-
-.tool-line {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 30px;
-}
-.tool-icon {
-    width: 30px;
-}
-.tool-icon img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-}
 
 
 @media only screen and (max-width: 700px) {

@@ -44,9 +44,9 @@
     object-fit: contain;
 }
 
-#i1 {flex-grow: 2.4;}
-#i2 {flex-grow: 2.97;}
-#i3 {flex-grow: 1.72;}
+#i1 {flex-grow: 1.111;}
+#i2 {flex-grow: 1.075;}
+#i3 {flex-grow: 1.146;}
 #c1{flex: 1.1;}
 
 @media only screen and (max-width: 700px) {
